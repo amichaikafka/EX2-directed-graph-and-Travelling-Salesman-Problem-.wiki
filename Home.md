@@ -12,11 +12,41 @@ class you need to give the best way for each agent to catch them all ;)
 ## Open the game
 There are two way to open the game, via the terminal and via a jar file (double click).
 ### Via terminal
-First make sure you found in Ex2test folder and then type: java -jar Ex2.jar your_id leve as you can see in the screenshot:
+First make sure you found in Ex2test folder and then type: java -jar Ex2.jar your_id(for login) leve as you can see in the screenshot:
 ![](https://raw.githubusercontent.com/amichaikafka/EX2-/cf4bb918c80dc03c8ccc5a4f7523601c204689ee/resources/terminal1.png)
  ### Via jar file
 1. First make sure you found in Ex2test folder and then double click on Ex2.jar:
 ![](https://raw.githubusercontent.com/amichaikafka/EX2-/cf4bb918c80dc03c8ccc5a4f7523601c204689ee/resources/viajar.png)
-2. 
 
+2. Press start game
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/openjar.jpg)
+
+3.Choose level number:
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/viajarlevel.jpg)
+
+4.Insert your id: (login)
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/viajarid.jpg)
+
+## The game:
+In the game there are few type of icon each represent something else:
+
+* agent:
+
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/Poke_Ball.png) 
+
+* pokemon:
+
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/dragon.png)
+
+* pokemon type -1:
+
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/pika3.png)
+
+* vertex:
+
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/vertex.png)
+
+* The game itself:
+
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/thegame.jpg) 
 
