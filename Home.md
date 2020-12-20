@@ -49,4 +49,21 @@ In the game there are few type of icon each represent something else:
 * The game itself:
 
 ![](https://github.com/amichaikafka/EX2-/blob/main/resources/thegame.jpg) 
+## Finishing the game
+After the game time is end you will get your score, to save it just press on the save button:
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/finshgame.jpg)  
+
+Enter your name:
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/savegame.jpg)
+
+The score will be in a text file in the Ex2test folder:
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/saveprofe.jpg)
+
+# Game algorithm
+There are two part of the game algorithm: before the game and while the game run.
+## Before the game:
+An important think was to place the agent in the right place before the game start.
+So i created a priority queue with pokemon which sorted by the pokemon's value in order to get the agent next to the higher value pokemon:
+      
+    
 
