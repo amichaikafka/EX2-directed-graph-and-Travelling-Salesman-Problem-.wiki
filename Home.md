@@ -112,5 +112,9 @@ Compute the actual path for this agent ( using shortestpath function from DWgrap
 ![](https://github.com/amichaikafka/EX2-/blob/main/resources/pathlist.jpg)
 
 Repeat these steps over and over until the game is over.
-    
+ 
+###  Documentation of my result in every level of the game, using the algorithms which i mentioned above.
+![](https://github.com/amichaikafka/EX2-/blob/main/resources/scores.jpg)  
+
+
 
